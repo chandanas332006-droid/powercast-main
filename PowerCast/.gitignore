@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Large data & binary artifacts (keep .gitkeep)
+dataset/*.csv
+dataset/**/*.csv
+processed/*.parquet
+processed/batches/*.parquet
+processed/batches/*.tmp
+processed/*checkpoint*.json
+models/*.pt
+models/*.pkl
+reports/*.json
+reports/*.csv
+reports/*.parquet
+reports/*.md
+temp_shards/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

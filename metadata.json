@@ -1,0 +1,6 @@
+{
+  "name": "PowerCast — Short-Term Data Center Workload Forecasting",
+  "description": "End-to-end 85.5M-record container workload data engineering pipeline (Polars/Parquet), PyTorch GRU/Transformer forecasting, Streamlit + Plotly dashboard, and Gemini operational advisor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
